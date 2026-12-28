@@ -82,15 +82,20 @@ location through the app; they can estimate an approximate location from your IP
 
 <h2>Health Connect (optional)</h2>
 <p>If you switch on <em>Sync with Health Connect</em> in the app's profile screen and grant
-permission, the app writes your daily step total into Android's Health Connect, and can read
-step totals recorded there by other apps. This is off by default.</p>
+permission, the app writes your daily step total into Android's Health Connect so that other
+health apps on your phone can use it. The app does not read any data from Health Connect. This is off
+by default.</p>
+<p>While the sync is on, the app updates each day's step total about once an hour, also in the
+background, and when you open the app. Only steps are written, not distance, calories or anything else.
+If you delete a day in the app's History while the sync is on, the app also deletes the step total it
+wrote for that day.</p>
 <p>Health Connect is an <strong>on-device</strong> store controlled by you, not by us. Turning
 this on does not send anything to us or to any server &mdash; we do not operate one. You can
 switch the sync off inside the app at any time, and revoke the app's access from Health Connect
 itself, which also lets you delete anything the app wrote.</p>
-<p>We request only the step permissions (<code>READ_STEPS</code> and <code>WRITE_STEPS</code>).
-We do not request heart rate, weight, sleep, nutrition or any other health data type, and we
-never read health data in the background.</p>
+<p>We request only the permission to write steps (<code>WRITE_STEPS</code>). We do not request
+permission to read steps, or any access to heart rate, weight, sleep, nutrition or any other health
+data type in Health Connect.</p>
 
 <h2 id="advertising">Advertising</h2>
 <p>The app is supported by ads served through <strong>Google AdMob</strong>. AdMob may also fill ads
