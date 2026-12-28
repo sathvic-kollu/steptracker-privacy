@@ -20,17 +20,17 @@
 
 <h1>Privacy Policy</h1>
 <p class="updated">Step Counter: Pedometer Walks &nbsp;&middot;&nbsp; Package <code>com.pedometer.stepcounter.dailywalk</code><br>
-Last updated: 6 December 2026</p>
+Last updated: 29 December 2026</p>
 <section id="about-app-developer" style="border:1px solid #8886;border-radius:10px;padding:12px 16px;margin:16px 0">
 <h2 style="margin-top:0">About this app and its developer</h2>
-<p>This privacy policy applies to the Android app &ldquo;<strong>Step Counter: Pedometer Walks</strong>&rdquo; on Google Play (also listed in other regions and languages as &ldquo;Step Counter - Pedometer Walk&rdquo;, &ldquo;Step Counter: Walk Pedometer&rdquo;).</p>
+<p>This privacy policy applies to the Android app &ldquo;<strong>Step Counter: Pedometer Walks</strong>&rdquo; on Google Play and Samsung Galaxy Store (also listed in other regions and languages as &ldquo;Step Counter - Pedometer Walk&rdquo;, &ldquo;Step Counter: Walk Pedometer&rdquo;).</p>
 <ul>
 <li>Package name: <code>com.pedometer.stepcounter.dailywalk</code></li>
 <li>Developer and legal entity: TechTenStein Services Private Limited (the Google Play developer of this app)</li>
 <li>Contact: <a href="mailto:contact@techtenstein.com">contact@techtenstein.com</a></li>
 <li>Website: <a href="https://techtenstein.com">https://techtenstein.com</a></li>
 </ul>
-<p>Last updated: 6 December 2026</p>
+<p>Last updated: 29 December 2026</p>
 </section>
 
 
@@ -39,22 +39,31 @@ your information. It is written to match exactly how the app actually behaves.</
 
 <h2>The short version</h2>
 <p>The app has no account and no sign-in. Your steps, water intake, sleep records and body profile
-are stored only on your own device and are never uploaded to us. We operate no servers and we
-receive no personal data from you. The only data leaving your device is what Google's advertising
-and billing services collect, described below.</p>
+are stored only on your own device. The app never uploads them to us and never gives them to
+advertisers. We operate no servers that receive your data from the app.</p>
+<p>The app shows ads. Google AdMob and the ad partners listed under
+<a href="#advertising">Advertising</a> receive data from your device, including its advertising ID,
+its IP address and device information. The app store handles the optional purchase, and the app
+checks whether a newer version is required. All of this is described below.</p>
 
 <h2>Information stored on your device</h2>
 <p>All of the following stays in the app's private storage on your phone. We cannot see it.</p>
 <table>
   <tr><th>What</th><th>Why</th></tr>
   <tr><td>Step counts, distance, calories and active time</td><td>To show your daily and historical activity</td></tr>
-  <tr><td>Height, weight, date of birth and gender</td><td>To calculate calories and stride length; entered by you during setup</td></tr>
+  <tr><td>Height, weight and gender</td><td>To work out your stride length (and therefore distance) and your calorie estimate. Entered by you during setup and used only on this device.</td></tr>
+  <tr><td>Date of birth</td><td>Shown on your profile screen. It is <strong>not</strong> used in the distance or calorie calculation.</td></tr>
+  <tr><td>Weight log (each weight you add, with its date)</td><td>To show your weight history</td></tr>
   <tr><td>Water intake log and hydration target</td><td>To run the water tracker</td></tr>
   <tr><td>Bedtime and wake-up records</td><td>To run the sleep tracker</td></tr>
   <tr><td>Your goals, reminders, language and theme settings</td><td>To keep the app configured the way you left it</td></tr>
 </table>
-<p>Uninstalling the app deletes all of this permanently. There is no cloud copy to delete because
-none is ever made.</p>
+<p>Uninstalling the app deletes all of this permanently. It does not delete step totals that the app
+already wrote to Health Connect (see "Health Connect" below) or backup files that you saved yourself.
+We never make a cloud copy.</p>
+<p><em>Save a backup file</em> in the app's profile screen saves this data and your settings to the
+place you choose, which can be a cloud service such as Google Drive. The file does not go to us. It
+stays there until you delete it.</p>
 
 <h2>Sensors and permissions</h2>
 <ul>
@@ -63,43 +72,99 @@ none is ever made.</p>
       on your device only.</li>
   <li><strong>Notifications (POST_NOTIFICATIONS)</strong> - used for the ongoing step-count
       notification and for any reminders you choose to switch on.</li>
-  <li><strong>Internet and network state</strong> - used only to load ads and to contact Google Play
-      for the optional purchase. Step counting works with no connection at all.</li>
+  <li><strong>Internet and network state</strong> - used to load ads, to contact the app store (Google Play
+      or Samsung Galaxy Store) for the optional purchase, and to check whether an update is required. Step counting works with no connection at all.</li>
+  <li><strong>Advertising ID (AD_ID)</strong> - lets Google AdMob and its ad partners read your
+      device's advertising ID, as described under Advertising.</li>
+  <li><strong>Foreground service (health)</strong> - keeps step counting running, with its ongoing
+      notification, while the app is not on screen.</li>
   <li><strong>Run at startup (RECEIVE_BOOT_COMPLETED)</strong> - so step counting and your reminders
       resume after you restart your phone.</li>
 </ul>
 <p>The app does <strong>not</strong> request location, camera, microphone, contacts, or access to
-your photos or files.</p>
+your photos or files. Because it has no location permission, ad partners cannot read your device's
+location through the app; they can estimate an approximate location from your IP address.</p>
 
 <h2>Health Connect (optional)</h2>
 <p>If you switch on <em>Sync with Health Connect</em> in the app's profile screen and grant
-permission, the app writes your daily step total into Android's Health Connect, and can read
-step totals recorded there by other apps. This is off by default.</p>
+permission, the app writes your daily step total into Android's Health Connect so that other
+health apps on your phone can use it. The app does not read any data from Health Connect. This is off
+by default.</p>
+<p>While the sync is on, the app updates each day's step total about once an hour, also in the
+background, and when you open the app. Only steps are written, not distance, calories or anything else.
+If you delete days in the app's History, however old, the app also deletes the step totals it wrote for
+those days from Health Connect. If you delete many days at once, this can take a few hours. If the sync
+is off when you delete a day, Health Connect keeps that day's total until you turn the sync on again;
+the app then deletes it. You can also delete it in Health Connect yourself at any time.</p>
 <p>Health Connect is an <strong>on-device</strong> store controlled by you, not by us. Turning
 this on does not send anything to us or to any server &mdash; we do not operate one. You can
 switch the sync off inside the app at any time, and revoke the app's access from Health Connect
 itself, which also lets you delete anything the app wrote.</p>
-<p>We request only the step permissions (<code>READ_STEPS</code> and <code>WRITE_STEPS</code>).
-We do not request heart rate, weight, sleep, nutrition or any other health data type, and we
-never read health data in the background.</p>
+<p>We request only the permission to write steps (<code>WRITE_STEPS</code>). We do not request
+permission to read steps, or any access to heart rate, weight, sleep, nutrition or any other health
+data type in Health Connect.</p>
 
-<h2>Advertising</h2>
-<p>The app is supported by ads served by <strong>Google AdMob</strong>. To show ads, AdMob may
-collect and use your device's advertising identifier, IP address, and information about how you
-interact with the ads. This is collected by Google, not by us, and is governed by
-<a href="https://policies.google.com/technologies/partner-sites">Google's Privacy &amp; Terms</a>.</p>
+<h2 id="advertising">Advertising</h2>
+<p>The app is supported by ads served through <strong>Google AdMob</strong>. AdMob may also fill ads
+through these mediation partners, whose software is included in the app (eight in the Google Play
+version, seven in the Samsung Galaxy Store version):</p>
+<ul>
+  <li>Meta Audience Network (Meta Platforms) &mdash; <a href="https://www.facebook.com/privacy/policy/">privacy policy</a></li>
+  <li>InMobi &mdash; <a href="https://www.inmobi.com/privacy-policy">privacy policy</a></li>
+  <li>Liftoff Monetize (Vungle) &mdash; <a href="https://liftoff.io/privacy-policy/">privacy policy</a></li>
+  <li>Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles &mdash; <a href="https://www.pangleglobal.com/privacy/enduser-en">privacy policy</a></li>
+  <li>Unity Ads (Unity Technologies) &mdash; <a href="https://unity.com/legal/privacy-policy">privacy policy</a></li>
+  <li>Yandex Mobile Ads (Yandex) &mdash; <a href="https://yandex.com/legal/confidential/en/">privacy policy</a></li>
+  <li>BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) &mdash; <a href="https://www.bigoads.com/privacy">privacy policy</a></li>
+  <li>VK Ads / myTarget (operated by VK), in the Google Play version of the app only &mdash; <a href="https://legal.vk.com/documents/privacy_policy_mytarget">privacy policy</a></li>
+</ul>
+<p>Google and these ad partners can collect and share your device's advertising ID, your IP address,
+approximate location estimated from the IP address, device information, app and ad interactions, and
+diagnostics. They use this to show, personalise and measure ads and to prevent fraud. In the Google
+Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects
+diagnostics and app performance data (such as your Android version, screen type and device
+information) for analytics and fraud prevention.
+According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). Each company handles this data under its own
+policy; for Google, see
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses information from
+apps that use its services</a>.</p>
+<p>The app does not give Google AdMob or any ad partner your steps, Health Connect data, water or
+sleep records, or body profile.</p>
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app shows a
 Google-certified consent form the first time it runs, and you choose whether personalised ads are
-allowed. You can change that choice at any time from
+allowed. Your answers reach the ad partners through the consent signals that the form stores and
+AdMob passes on. Where it applies to you, you can change your choice at any time from
 <em>Profile &rarr; Ad privacy options</em> inside the app.</p>
+<p>The consent form also records US state privacy choices. The app passes your US choice to Pangle,
+Unity Ads, Liftoff Monetize, BIGO Ads and, in the Google Play version, VK Ads / myTarget. BIGO Ads and VK Ads / myTarget get a
+yes/no flag on every launch and again after you change your choices. It is &ldquo;no&rdquo; when you
+have opted out of the sale or sharing of your personal information, when your choice cannot be read,
+or before this launch's consent check finishes.</p>
+<p>Yandex gets a single yes/no consent flag at the same times. It is &ldquo;yes&rdquo; only when the
+consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR
+does not apply to you or you consented to storing information on your device, building an ads profile
+and personalised ads (TCF purposes 1, 3 and 4). In every other case it is &ldquo;no&rdquo;. The app
+also tells Yandex that you are not to be treated as a child user, because the app is not directed at
+children.</p>
 <p>You can also reset or delete your advertising ID from your device's own settings
-(<em>Settings &rarr; Google &rarr; Ads</em> on most Android phones).</p>
+(<em>Settings &rarr; Google &rarr; Ads</em> on most Android phones). Buying Remove Ads stops ad
+requests.</p>
 
 <h2>Purchases</h2>
 <p>The app offers one optional, one-time in-app purchase that permanently removes ads. Payments are
-handled entirely by <strong>Google Play Billing</strong>. We never see or store your name, card
-details or billing address. The app only records, on your own device, whether the purchase is
-active.</p>
+handled by <strong>Google Play Billing</strong> in the Google Play version and by
+<strong>Samsung In-App Purchase</strong> in the Samsung Galaxy Store version, under
+<a href="https://policies.google.com/privacy">Google's</a> or
+<a href="https://www.samsung.com/global/privacy/">Samsung's</a> own policy. We never see or store
+your card details or billing address. The app asks the store whether you own the item and records
+the answer on your own device.</p>
+
+<h2>Update check</h2>
+<p>The app checks whether a newer version is required. The Google Play version uses Google Play's
+in-app update feature. The Samsung Galaxy Store version downloads a small version file from GitHub
+Pages (sathvic-kollu.github.io); GitHub receives your IP address and basic request data, as with any
+web request. The Google Play version can also show Google Play's in-app review prompt, which Google
+provides under its own policy.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and we do not knowingly collect any information from
@@ -111,15 +176,21 @@ profile you entered. They are for general fitness awareness only and are not med
 medical device, and should not be used to diagnose or treat any condition.</p>
 
 <h2>Data security</h2>
-<p>Your data never leaves your device, which removes most transmission risk. On-device data is
-protected by Android's application sandbox and by whatever screen lock and device encryption you
+<p>Your steps, water and sleep records and body profile stay on your device, which removes most
+transmission risk for them. The advertising and purchase data described above is sent to the companies
+named there. On-device data is protected by Android's application sandbox and by whatever screen lock and device encryption you
 have enabled.</p>
 
 <h2>Your rights</h2>
-<p>Because we hold no data about you, there is nothing for us to export, correct or erase on your
-behalf. You have complete control: clear individual records inside the app, use
+<p>We hold no copy of the data the app stores on your device, so there is nothing for us to export,
+correct or erase on your behalf. You control it: delete weight entries inside the app, use
 <em>Settings &rarr; Apps &rarr; Step Counter &rarr; Storage &rarr; Clear data</em> to wipe
-everything, or uninstall the app.</p>
+everything the app stores, or uninstall the app. Step totals in Health Connect and backup files you
+saved are not removed by this: delete them in Health Connect and in the place where you saved them. To request deletion of any personal data we hold about you, such as a
+support email you sent us, email contact@techtenstein.com. For advertising data, use <em>Ad privacy options</em> where it applies, reset
+your advertising ID, or contact Google or the ad partner that holds the data. Depending on where you
+live, you may also have the right to opt out of the sale or sharing of personal information for
+targeted advertising and to complain to your data protection authority.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the revised version will be posted at this same address with an updated
